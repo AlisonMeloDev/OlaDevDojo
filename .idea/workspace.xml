@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a12d073a-c2cf-400f-946d-741a5c27c6b0" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="37Dl0pamGrUZ7AczhlzPqB6gQpD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Aula03TiposPrimitivosExercicio.executor": "Run",
+    "Application.Aula04Operadores.executor": "Run",
+    "Application.Aula05EstruturaDeRepeticao02.executor": "Run",
+    "Application.Aula05EstruturasCondicionais.executor": "Run",
+    "Application.Aula05EstruturasCondicionais01.executor": "Run",
+    "Application.Aula05EstruturasCondicionais02.executor": "Run",
+    "Application.Aula05EstruturasCondicionais03.executor": "Run",
+    "Application.Aula05EstruturasCondicionais04.executor": "Run",
+    "Application.Aula05EstruturasCondicionais05.executor": "Run",
+    "Application.Aula05EstruturasCondicionais06.executor": "Run",
+    "Application.Aula06EstruturaDeRepeticao02.executor": "Run",
+    "Application.Aula06EstruturaDeRepeticao03.executor": "Run",
+    "Application.Aula06EstruturaDeRepeticao04.executor": "Run",
+    "Application.Aula06EstruturaDeRepeticao05.executor": "Run",
+    "Application.Aula07Arrays01.executor": "Run",
+    "Application.Aula07Arrays03.executor": "Run",
+    "Application.Aula07Arrays04.executor": "Run",
+    "Application.Aula08ArraysMultidimensonais01.executor": "Run",
+    "Application.Aula08ArraysMultidimensonais03.executor": "Run",
+    "Application.CalculadoraTest01.executor": "Run",
+    "Application.CalculadoraTest05.executor": "Run",
+    "Application.CarroTest01.executor": "Run",
+    "Application.EstudanteTest01.executor": "Run",
+    "Application.EstudanteTest02.executor": "Run",
+    "Application.FuncionarioTest01.executor": "Run",
+    "Application.ProfessorTest01.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "onboarding.tips.debug.path": "C:/Users/Usuario/IdeaProjects/OlaDevDojo/src/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.FuncionarioTest01">
+    <configuration name="CalculadoraTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.CalculadoraTest01" />
+      <module name="OlaDevDojo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalculadoraTest05" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.CalculadoraTest05" />
+      <module name="OlaDevDojo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EstudanteTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.EstudanteTest01" />
+      <module name="OlaDevDojo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EstudanteTest02" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.javacore.Aintroducaoclasses.test.EstudanteTest02" />
+      <module name="OlaDevDojo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.javacore.Aintroducaoclasses.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FuncionarioTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.FuncionarioTest01" />
+      <module name="OlaDevDojo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.javacore.Bintroducaometodos.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.FuncionarioTest01" />
+        <item itemvalue="Application.CalculadoraTest05" />
+        <item itemvalue="Application.EstudanteTest01" />
+        <item itemvalue="Application.EstudanteTest02" />
+        <item itemvalue="Application.CalculadoraTest01" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a12d073a-c2cf-400f-946d-741a5c27c6b0" name="Changes" comment="" />
+      <created>1766445303110</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1766445303110</updated>
+    </task>
+    <servers />
+  </component>
+</project>
