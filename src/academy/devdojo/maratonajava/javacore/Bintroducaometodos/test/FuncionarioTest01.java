@@ -8,9 +8,9 @@ public class FuncionarioTest01 {
         Funcionario funcionario = new Funcionario();
         ImpressoraFuncionario imprime = new ImpressoraFuncionario();
 
-        funcionario.nome = "Roberto";
-        funcionario.idade = 32;
-        funcionario.salarios = new double[]{2100, 2452.50, 1900};
+        funcionario.setNome("Roberto");
+        funcionario.setIdade(32);
+        funcionario.setSalarios(new double[]{2100, 2452.50, 1900});
 
         imprime.imprime(funcionario);
         funcionario.mediaSal();
