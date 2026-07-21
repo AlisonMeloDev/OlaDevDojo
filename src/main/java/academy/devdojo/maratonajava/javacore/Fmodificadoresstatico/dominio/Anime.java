@@ -1,7 +1,5 @@
 package academy.devdojo.maratonajava.javacore.Fmodificadoresstatico.dominio;
 
-import java.sql.SQLOutput;
-
 public class Anime {
     private String nome;
     private static int[] episodios;
