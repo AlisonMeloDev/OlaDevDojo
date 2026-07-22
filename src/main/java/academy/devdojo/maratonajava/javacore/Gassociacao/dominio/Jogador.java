@@ -20,11 +20,11 @@ public class Jogador {
     public void  setTime(Time time){
         this.time = time;
     }
+
     public String getNome() {
 
         return nome;
     }
-
     public void setNome(String nome) {
         this.nome = nome;
     }
